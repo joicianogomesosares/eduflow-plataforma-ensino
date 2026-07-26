@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz — EduFlow</title>
+  <meta name="description" content="Quiz final do curso na EduFlow." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <section class="section">
+    <div class="container">
+      <div class="crumbs" id="crumbs" style="margin-bottom:20px;color:var(--text-soft);font-weight:600;font-size:0.88rem;"></div>
+
+      <!-- Área do quiz em andamento -->
+      <div class="quiz-card" id="quiz-area">
+        <div class="quiz-progress">
+          <span class="count" id="q-count">Pergunta 1 de 5</span>
+          <div class="track"><div class="fill" id="q-fill" style="width:20%"></div></div>
+        </div>
+        <h2 class="quiz-pergunta" id="q-pergunta">...</h2>
+        <div class="quiz-opcoes" id="q-opcoes"></div>
+        <div class="quiz-footer">
+          <span class="quiz-feedback" id="q-feedback"></span>
+          <button class="btn btn-primary" id="q-proxima" disabled>Confirmar</button>
+        </div>
+      </div>
+
+      <!-- Tela de resultado (escondida até o fim) -->
+      <div class="resultado hidden" id="resultado"></div>
+    </div>
+  </section>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

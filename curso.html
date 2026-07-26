@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso — EduFlow</title>
+  <meta name="description" content="Detalhes do curso, aulas e progresso na EduFlow." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <!-- Capa do curso (preenchida via JS) -->
+  <section class="course-hero" id="course-hero">
+    <div class="overlay" id="course-overlay"></div>
+    <div class="container" id="course-hero-inner"></div>
+  </section>
+
+  <section class="section">
+    <div class="container layout-2col">
+      <!-- Coluna principal: descrição + aulas -->
+      <div>
+        <h2>Sobre o curso</h2>
+        <p id="course-desc" style="color:var(--text-soft);max-width:640px;"></p>
+
+        <h2 style="margin-top:34px;">Conteúdo do curso</h2>
+        <p style="color:var(--text-mute);margin-top:-6px;" id="aulas-resumo"></p>
+        <div class="modulos" id="modulos"></div>
+      </div>
+
+      <!-- Coluna lateral: progresso e ações -->
+      <aside>
+        <div class="side-card">
+          <h3>Seu progresso</h3>
+          <div class="ring-wrap">
+            <div class="ring" id="ring" style="--p:0"><span id="ring-pct">0%</span></div>
+            <div class="ring-label">
+              <b id="ring-feitas">0 de 0 aulas</b><br>
+              <span id="ring-status">Você ainda não começou</span>
+            </div>
+          </div>
+          <ul class="facts">
+            <li><span>Nível</span><span id="fact-nivel">—</span></li>
+            <li><span>Duração</span><span id="fact-duracao">—</span></li>
+            <li><span>Categoria</span><span id="fact-categoria">—</span></li>
+            <li><span>Instrutor</span><span id="fact-instrutor">—</span></li>
+          </ul>
+          <div class="side-actions">
+            <a class="btn btn-primary btn-block" id="btn-comecar" href="#">Começar a assistir</a>
+            <a class="btn btn-ghost btn-block" id="btn-quiz" href="#">Fazer o quiz final</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/curso.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrar — EduFlow</title>
+  <meta name="description" content="Acesso de demonstração da EduFlow (sem backend)." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <main class="auth-wrap">
+    <div class="auth-card">
+      <div class="logo-lg" aria-hidden="true">🎓</div>
+      <h1 id="auth-titulo">Bem-vindo(a) à EduFlow</h1>
+      <p class="sub" id="auth-sub">Entre para acompanhar seu progresso e emitir certificados.</p>
+
+      <form id="login-form" novalidate>
+        <div class="form-field">
+          <label for="nome">Seu nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex.: Joiciano Gomes" autocomplete="name" required />
+        </div>
+        <div class="form-field">
+          <label for="email">E-mail (opcional)</label>
+          <input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Entrar</button>
+      </form>
+
+      <!-- Sessão de usuário já logado -->
+      <div id="ja-logado" class="hidden" style="text-align:center;margin-top:18px">
+        <button class="btn btn-ghost btn-block" id="btn-sair">Sair da conta</button>
+      </div>
+
+      <div class="demo-note">
+        <span class="emoji" aria-hidden="true">ℹ️</span>
+        <span><strong>Login de demonstração.</strong> Nenhum dado é enviado a servidores — seu nome é
+        guardado apenas no <code>localStorage</code> do seu navegador para personalizar o painel e o certificado.</span>
+      </div>
+    </div>
+  </main>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

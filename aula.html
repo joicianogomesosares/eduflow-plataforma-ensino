@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aula — EduFlow</title>
+  <meta name="description" content="Player de aula da EduFlow." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <section class="section">
+    <div class="container">
+      <div class="crumbs" id="crumbs" style="margin-bottom:16px;color:var(--text-soft);font-weight:600;font-size:0.88rem;"></div>
+
+      <div class="player-wrap">
+        <!-- Coluna do player -->
+        <div>
+          <div class="player">
+            <div class="video-area" id="video-area">
+              <div class="noise" aria-hidden="true"></div>
+              <button class="play-btn" id="play-btn" aria-label="Reproduzir aula">▶</button>
+              <div class="video-caption" id="video-caption"></div>
+            </div>
+            <!-- Barra de controles simulada -->
+            <div class="controls">
+              <button id="ctrl-play" aria-label="Reproduzir ou pausar">▶</button>
+              <span id="tempo-atual">0:00</span>
+              <div class="bar" id="bar"><div class="played" id="played"></div></div>
+              <span id="tempo-total">0:00</span>
+              <button aria-label="Volume">🔊</button>
+              <button aria-label="Tela cheia">⛶</button>
+            </div>
+          </div>
+
+          <div class="aula-corpo">
+            <div class="aula-meta" id="aula-meta"></div>
+            <h1 id="aula-titulo"></h1>
+            <p id="aula-descricao" style="color:var(--text-soft)"></p>
+
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+              <button class="btn btn-primary" id="btn-concluir">Marcar como concluída</button>
+              <a class="btn btn-ghost" id="btn-voltar-curso" href="#">Voltar ao curso</a>
+            </div>
+
+            <div class="aula-nav">
+              <a class="btn btn-ghost" id="btn-anterior" href="#">← Aula anterior</a>
+              <a class="btn btn-ghost" id="btn-proxima" href="#">Próxima aula →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Playlist lateral -->
+        <aside class="playlist">
+          <div class="pl-head"><b id="pl-curso">Curso</b><br><span id="pl-info">0 aulas</span></div>
+          <ol id="playlist"></ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/aula.js"></script>
+</body>
+</html>

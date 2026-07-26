@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificado — EduFlow</title>
+  <meta name="description" content="Certificado de conclusão do curso na EduFlow." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <section class="section">
+    <div class="container">
+      <div class="cert-toolbar no-print">
+        <div>
+          <h2 style="margin:0">Seu certificado</h2>
+          <p style="margin:2px 0 0;color:var(--text-soft)">Confira seu nome e imprima ou salve em PDF.</p>
+        </div>
+        <form class="cert-form" id="cert-form">
+          <div class="field">
+            <label for="nome-aluno">Nome no certificado</label>
+            <input type="text" id="nome-aluno" placeholder="Digite seu nome completo" autocomplete="name" />
+          </div>
+          <button type="submit" class="btn btn-ghost">Atualizar nome</button>
+          <button type="button" class="btn btn-primary" id="btn-imprimir">🖨 Imprimir / PDF</button>
+        </form>
+      </div>
+
+      <!-- Aviso quando o quiz ainda não foi aprovado -->
+      <div class="quiz-card hidden" id="bloqueio" style="text-align:center;max-width:560px">
+        <div style="font-size:2.4rem">🔒</div>
+        <h2>Certificado ainda bloqueado</h2>
+        <p style="color:var(--text-soft)">Você precisa ser aprovado no quiz final (nota mínima de 70%) para liberar o certificado deste curso.</p>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px">
+          <a class="btn btn-primary" id="link-quiz" href="#">Fazer o quiz agora</a>
+          <a class="btn btn-ghost" href="index.html">Voltar ao catálogo</a>
+        </div>
+      </div>
+
+      <!-- O certificado -->
+      <div id="cert-container">
+        <div class="certificado" id="certificado">
+          <div class="inner">
+            <div class="selo" aria-hidden="true">🏅</div>
+            <div class="cert-brand"><span class="logo">🎓</span> EduFlow</div>
+            <div class="titulo">Certificado de Conclusão</div>
+            <p class="texto">Certificamos que</p>
+            <div class="aluno" id="cert-nome">Aluno(a) EduFlow</div>
+            <p class="texto">
+              concluiu com aproveitamento o curso <span class="curso-nome" id="cert-curso">—</span>,
+              com carga horária de <strong id="cert-carga">—</strong>, obtendo aprovação na avaliação final
+              com nota de <strong id="cert-nota">—</strong>.
+            </p>
+            <div class="rodape">
+              <div class="assinatura">
+                <div class="nome" id="cert-instrutor">Instrutor</div>
+                <div class="linha">Instrutor(a) do curso</div>
+              </div>
+              <div class="assinatura">
+                <div class="nome">EduFlow</div>
+                <div class="linha">Plataforma de Ensino Online</div>
+              </div>
+            </div>
+            <div class="codigo" id="cert-codigo">Código de validação: —</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="app-footer" class="no-print"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/certificado.js"></script>
+</body>
+</html>

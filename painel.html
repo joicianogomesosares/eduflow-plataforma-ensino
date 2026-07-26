@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Painel — EduFlow</title>
+  <meta name="description" content="Acompanhe seus cursos em andamento e a porcentagem de conclusão." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="app-header"></header>
+
+  <section class="painel-hero">
+    <div class="container">
+      <h1 id="saudacao">Meu Painel</h1>
+      <p id="subtitulo">Acompanhe seu progresso e continue de onde parou.</p>
+
+      <div class="stats-row" id="stats"></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px">
+    <div class="container">
+      <div class="section-head"><div><h2 id="titulo-lista">Cursos em andamento</h2></div>
+        <a class="btn btn-ghost" href="index.html">+ Explorar cursos</a>
+      </div>
+      <div class="painel-lista" id="lista"></div>
+
+      <div class="empty-state hidden" id="vazio">
+        <div class="emoji">🚀</div>
+        <h3>Você ainda não começou nenhum curso</h3>
+        <p>Escolha um curso no catálogo e seu progresso aparecerá aqui.</p>
+        <a class="btn btn-primary" href="index.html">Ver catálogo</a>
+      </div>
+    </div>
+  </section>
+
+  <footer id="app-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/painel.js"></script>
+</body>
+</html>
