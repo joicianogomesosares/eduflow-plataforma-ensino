@@ -51,19 +51,21 @@
     var feitas = EduStore.contarAulasFeitas(c.id, total);
     return '' +
       '<article class="card-curso">' +
-        '<a href="curso.html?id=' + c.id + '" class="card-capa" style="background:' + c.gradiente + '" aria-label="Abrir curso ' + EduUI.escapar(c.titulo) + '">' +
+        '<a href="curso.html?id=' + c.id + '" class="card-capa" aria-label="Abrir curso ' + EduUI.escapar(c.titulo) + '">' +
+          '<img class="capa-img" src="' + c.capa + '" alt="' + EduUI.escapar(c.capaAlt) + '" loading="lazy" width="800" height="533" />' +
           '<span class="cat-tag">' + c.categoria + '</span>' +
-          '<span>' + c.icone + '</span>' +
         '</a>' +
         '<div class="card-body">' +
           '<div class="card-meta">' +
             '<span class="badge badge-nivel">' + c.nivel + '</span>' +
-            '<span class="badge">⏱ ' + c.duracao + '</span>' +
+            '<span class="badge">' + EduIcons.svg("clock", 14) + c.duracao + '</span>' +
           '</div>' +
           '<h3><a href="curso.html?id=' + c.id + '">' + EduUI.escapar(c.titulo) + '</a></h3>' +
           '<p class="resumo">' + EduUI.escapar(c.resumo) + '</p>' +
           '<div class="card-instrutor">' +
-            '<span class="avatar-sm">' + EduUI.iniciais(c.instrutor) + '</span>' +
+            '<span class="avatar-sm">' +
+              '<img src="' + c.instrutorFoto + '" alt="' + EduUI.escapar(c.instrutorAlt) + '" loading="lazy" width="60" height="60" />' +
+            '</span>' +
             'Por ' + EduUI.escapar(c.instrutor) +
           '</div>' +
           (pct > 0

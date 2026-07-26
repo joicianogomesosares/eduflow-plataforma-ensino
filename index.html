@@ -12,21 +12,51 @@
 
   <!-- Seção de destaque -->
   <section class="hero">
-    <div class="container hero-inner">
-      <span class="eyebrow">✨ Novos cursos toda semana</span>
-      <h1>Aprenda algo novo e <span class="grad">transforme sua carreira</span></h1>
-      <p class="lead">
-        Cursos práticos de tecnologia, design, negócios e idiomas — no seu ritmo,
-        com acompanhamento de progresso, quizzes e certificado ao concluir.
-      </p>
-      <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#catalogo">Explorar cursos</a>
-        <a class="btn btn-ghost btn-lg" href="painel.html">Ver meu painel</a>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <svg class="ic" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10.7l-6.1 1.9L12 18l-1.9-5.4L4 10.7l6.1-1.9L12 3z"/></svg>
+          Novos cursos toda semana
+        </span>
+        <h1>Aprenda algo novo e <span class="grad">transforme sua carreira</span></h1>
+        <p class="lead">
+          Cursos práticos de tecnologia, design, negócios e idiomas — no seu ritmo,
+          com acompanhamento de progresso, quizzes e certificado ao concluir.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#catalogo">
+            <svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            Explorar cursos
+          </a>
+          <a class="btn btn-ghost btn-lg" href="painel.html">
+            <svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Ver meu painel
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-ic"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+            <b>6</b><span>Cursos disponíveis</span>
+          </div>
+          <div class="stat">
+            <span class="stat-ic"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg></span>
+            <b>32</b><span>Aulas em vídeo</span>
+          </div>
+          <div class="stat">
+            <span class="stat-ic"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1"/></svg></span>
+            <b>100%</b><span>Online e gratuito</span>
+          </div>
+        </div>
       </div>
-      <div class="hero-stats">
-        <div class="stat"><b>6</b><span>Cursos disponíveis</span></div>
-        <div class="stat"><b>32</b><span>Aulas em vídeo</span></div>
-        <div class="stat"><b>100%</b><span>Online e gratuito</span></div>
+
+      <div class="hero-media">
+        <div class="hero-media-frame">
+          <img src="assets/img/hero.jpg" alt="Duas pessoas estudando juntas em um notebook sobre uma mesa organizada, com caderno e lápis" loading="lazy" width="1400" height="934" />
+        </div>
+        <div class="hero-badge">
+          <span class="hero-badge-ic"><svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 12.9 17 22l-5-3-5 3 1.5-9.1"/></svg></span>
+          <div><b>Certificado</b><span>ao concluir cada curso</span></div>
+        </div>
       </div>
     </div>
   </section>
@@ -43,7 +73,7 @@
 
       <div class="toolbar">
         <div class="search-box">
-          <span class="icon" aria-hidden="true">🔎</span>
+          <span class="icon" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <label class="sr-only" for="busca">Buscar cursos</label>
           <input type="search" id="busca" placeholder="Buscar por curso, tema ou instrutor..." autocomplete="off" />
         </div>
@@ -53,7 +83,7 @@
       <div class="grid-cursos" id="grid-cursos" aria-live="polite"></div>
 
       <div class="empty-state hidden" id="empty">
-        <div class="emoji">🔍</div>
+        <div class="emoji"><svg class="ic" viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
         <h3>Nenhum curso encontrado</h3>
         <p>Tente ajustar a busca ou selecionar outra categoria.</p>
       </div>
@@ -61,14 +91,80 @@
   </section>
 
   <!-- Sobre / como funciona -->
-  <section class="section" id="sobre" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <section class="section section-alt" id="sobre">
     <div class="container">
-      <div class="section-head"><div><h2>Como funciona</h2><p>Do primeiro clique ao certificado.</p></div></div>
-      <div class="grid-cursos">
-        <div class="card-curso" style="padding:24px;"><div style="font-size:2rem">📚</div><h3>1. Escolha um curso</h3><p class="resumo">Navegue pelo catálogo, filtre por categoria e encontre a trilha ideal para o seu momento.</p></div>
-        <div class="card-curso" style="padding:24px;"><div style="font-size:2rem">✅</div><h3>2. Assista e conclua</h3><p class="resumo">Marque cada aula como concluída. Seu progresso fica salvo automaticamente no navegador.</p></div>
-        <div class="card-curso" style="padding:24px;"><div style="font-size:2rem">🏆</div><h3>3. Faça o quiz</h3><p class="resumo">Teste o que aprendeu com um quiz de 5 perguntas. Acertando 70% ou mais, você é aprovado.</p></div>
-        <div class="card-curso" style="padding:24px;"><div style="font-size:2rem">📜</div><h3>4. Gere o certificado</h3><p class="resumo">Baixe ou imprima um certificado com o seu nome comprovando a conclusão do curso.</p></div>
+
+      <!-- Faixa "Sobre" com fotos reais -->
+      <div class="about-band">
+        <div class="about-media">
+          <div class="about-photo about-photo-main">
+            <img src="assets/img/study1.jpg" alt="Dois estudantes sentados ao ar livre compartilhando um notebook" loading="lazy" width="1400" height="933" />
+          </div>
+          <div class="about-photo about-photo-sub">
+            <img src="assets/img/study2.jpg" alt="Aluna acenando durante uma videochamada de estudo no notebook" loading="lazy" width="1400" height="933" />
+          </div>
+          <div class="about-float">
+            <span class="about-float-ic">
+              <svg class="ic" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </span>
+            <div><b>6 trilhas</b><span>32 aulas no total</span></div>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="eyebrow eyebrow-soft">Sobre a EduFlow</span>
+          <h2>Uma plataforma feita para você aprender de verdade</h2>
+          <p>
+            A EduFlow reúne trilhas práticas de tecnologia, design, negócios e idiomas
+            em um só lugar. Você estuda no seu ritmo, acompanha o progresso a cada aula
+            e comprova o aprendizado com uma avaliação final e um certificado.
+          </p>
+          <ul class="checklist">
+            <li>
+              <svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Trilhas organizadas do básico ao avançado
+            </li>
+            <li>
+              <svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Progresso salvo automaticamente no seu navegador
+            </li>
+            <li>
+              <svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Quiz de avaliação e certificado ao concluir
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Como funciona (passos) -->
+      <div class="section-head steps-head"><div><h2>Como funciona</h2><p>Do primeiro clique ao certificado.</p></div></div>
+      <div class="steps-band">
+        <div class="steps-media">
+          <img src="assets/img/laptop.jpg" alt="Duas alunas estudando lado a lado, cada uma em seu notebook, com um caderno aberto entre elas" loading="lazy" width="1400" height="1902" />
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-n">01</span>
+            <h3>Escolha um curso</h3>
+            <p>Navegue pelo catálogo, filtre por categoria e encontre a trilha ideal para o seu momento.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-n">02</span>
+            <h3>Assista e conclua</h3>
+            <p>Marque cada aula como concluída. Seu progresso fica salvo automaticamente no navegador.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-n">03</span>
+            <h3>Faça o quiz</h3>
+            <p>Teste o que aprendeu com um quiz de 5 perguntas. Acertando 70% ou mais, você é aprovado.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-n">04</span>
+            <h3>Gere o certificado</h3>
+            <p>Baixe ou imprima um certificado com o seu nome comprovando a conclusão do curso.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>

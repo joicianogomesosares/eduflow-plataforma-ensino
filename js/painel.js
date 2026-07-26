@@ -28,13 +28,13 @@
   var totalAulasFeitas = comProgresso.reduce(function (s, x) { return s + x.feitas; }, 0);
 
   document.getElementById("stats").innerHTML =
-    statCard("📚", comProgresso.length, "Cursos iniciados") +
-    statCard("⏳", emAndamento, "Em andamento") +
-    statCard("✅", concluidos, "Concluídos") +
-    statCard("📜", certificados, "Certificados");
+    statCard("book", comProgresso.length, "Cursos iniciados") +
+    statCard("clock", emAndamento, "Em andamento") +
+    statCard("check", concluidos, "Concluídos") +
+    statCard("award", certificados, "Certificados");
 
   function statCard(ic, valor, label) {
-    return '<div class="stat-card"><div class="ic">' + ic + '</div><b>' + valor + '</b><span>' + label + '</span></div>';
+    return '<div class="stat-card"><div class="ic">' + EduIcons.svg(ic, 24) + '</div><b>' + valor + '</b><span>' + label + '</span></div>';
   }
 
   /* ---------- Lista de cursos ---------- */
@@ -57,12 +57,14 @@
   lista.innerHTML = comProgresso.map(function (x) {
     var c = x.curso;
     var selo = "";
-    if (x.pct === 100) selo = '<span class="badge" style="background:color-mix(in srgb,var(--success) 16%,transparent);color:var(--success)">✓ Concluído</span>';
-    if (x.quiz && x.quiz.aprovado) selo += ' <span class="badge badge-nivel">📜 Certificado</span>';
+    if (x.pct === 100) selo = '<span class="badge badge-ok">' + EduIcons.svg("check", 13) + ' Concluído</span>';
+    if (x.quiz && x.quiz.aprovado) selo += ' <span class="badge badge-nivel">' + EduIcons.svg("award", 13) + ' Certificado</span>';
 
     return '' +
       '<a class="painel-item" href="curso.html?id=' + c.id + '">' +
-        '<span class="cap" style="background:' + c.gradiente + '">' + c.icone + '</span>' +
+        '<span class="cap">' +
+          '<img src="' + c.capa + '" alt="' + EduUI.escapar(c.capaAlt) + '" loading="lazy" width="800" height="533" />' +
+        '</span>' +
         '<div class="info">' +
           '<h3>' + EduUI.escapar(c.titulo) + '</h3>' +
           '<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">' +

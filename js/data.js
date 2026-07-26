@@ -17,9 +17,14 @@ const EDU_DATA = {
       nivel: "Iniciante",
       duracao: "8h",
       instrutor: "Rafael Mendes",
-      // Gradiente usado como capa (sem imagem externa)
+      // Foto de capa real (arquivo local) + texto alternativo descritivo
+      capa: "assets/img/cursos/logica.jpg",
+      capaAlt: "Tela de notebook exibindo código-fonte colorido em um editor",
+      // Retrato do instrutor (avatar circular)
+      instrutorFoto: "assets/img/pessoas/p1.jpg",
+      instrutorAlt: "Retrato de Rafael Mendes, instrutor do curso",
+      // Gradiente mantido como tinta de marca sobre a foto (capa do curso e player)
       gradiente: "linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%)",
-      icone: "🧠",
       resumo:
         "Aprenda a pensar como uma pessoa programadora antes de decorar qualquer linguagem: algoritmos, variáveis, condições e repetição.",
       descricao:
@@ -49,8 +54,11 @@ const EDU_DATA = {
       nivel: "Iniciante",
       duracao: "12h",
       instrutor: "Camila Ferreira",
+      capa: "assets/img/cursos/javascript.jpg",
+      capaAlt: "Monitor exibindo o código HTML de uma página web em um editor",
+      instrutorFoto: "assets/img/pessoas/p2.jpg",
+      instrutorAlt: "Retrato de Camila Ferreira, instrutora do curso",
       gradiente: "linear-gradient(135deg, #f59e0b 0%, #f43f5e 100%)",
-      icone: "⚡",
       resumo:
         "A linguagem da web na prática: manipule páginas, responda a cliques e crie suas primeiras aplicações interativas.",
       descricao:
@@ -80,8 +88,11 @@ const EDU_DATA = {
       nivel: "Iniciante",
       duracao: "10h",
       instrutor: "Beatriz Nogueira",
+      capa: "assets/img/cursos/design.jpg",
+      capaAlt: "Mesa de design com notebook, cartela de cores, lápis e desenhos a grafite",
+      instrutorFoto: "assets/img/pessoas/p3.jpg",
+      instrutorAlt: "Retrato de Beatriz Nogueira, instrutora do curso",
       gradiente: "linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%)",
-      icone: "🎨",
       resumo:
         "Princípios visuais que fazem qualquer peça parecer profissional: cor, tipografia, alinhamento e espaço.",
       descricao:
@@ -110,8 +121,11 @@ const EDU_DATA = {
       nivel: "Intermediário",
       duracao: "9h",
       instrutor: "Lucas Andrade",
+      capa: "assets/img/cursos/marketing.jpg",
+      capaAlt: "Duas pessoas analisando relatórios com gráficos e um painel de dados na tela",
+      instrutorFoto: "assets/img/pessoas/p5.jpg",
+      instrutorAlt: "Retrato de Lucas Andrade, instrutor do curso",
       gradiente: "linear-gradient(135deg, #10b981 0%, #06b6d4 100%)",
-      icone: "📈",
       resumo:
         "Atraia, converta e fidelize clientes na internet com estratégia, conteúdo e métricas que importam.",
       descricao:
@@ -140,8 +154,11 @@ const EDU_DATA = {
       nivel: "Avançado",
       duracao: "7h",
       instrutor: "Patrícia Souza",
+      capa: "assets/img/cursos/excel.jpg",
+      capaAlt: "Mão sobre o teclado de um notebook ao lado de uma folha cheia de gráficos",
+      instrutorFoto: "assets/img/pessoas/p6.jpg",
+      instrutorAlt: "Retrato de Patrícia Souza, instrutora do curso",
       gradiente: "linear-gradient(135deg, #22c55e 0%, #15803d 100%)",
-      icone: "📊",
       resumo:
         "Domine fórmulas poderosas, tabelas dinâmicas e automação para transformar planilhas em ferramentas de decisão.",
       descricao:
@@ -170,8 +187,11 @@ const EDU_DATA = {
       nivel: "Intermediário",
       duracao: "15h",
       instrutor: "Daniel Oliveira",
+      capa: "assets/img/cursos/ingles.jpg",
+      capaAlt: "Pessoa conversando com dois colegas em uma videochamada pelo notebook",
+      instrutorFoto: "assets/img/pessoas/p4.jpg",
+      instrutorAlt: "Retrato de Daniel Oliveira, instrutor do curso",
       gradiente: "linear-gradient(135deg, #3b82f6 0%, #1e40af 100%)",
-      icone: "💬",
       resumo:
         "Comunique-se com confiança em reuniões, e-mails e apresentações profissionais em inglês.",
       descricao:

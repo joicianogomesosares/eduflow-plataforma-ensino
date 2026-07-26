@@ -9,7 +9,7 @@
   var curso = buscarCurso(EduUI.param("curso"));
   if (!curso) {
     document.getElementById("cert-container").innerHTML =
-      '<div class="empty-state"><div class="emoji">😕</div><h3>Curso não encontrado</h3>' +
+      '<div class="empty-state"><div class="emoji">' + EduIcons.svg("alert-circle", 46) + '</div><h3>Curso não encontrado</h3>' +
       '<a class="btn btn-primary" href="index.html">Voltar ao catálogo</a></div>';
     document.querySelector(".cert-toolbar").classList.add("hidden");
     return;

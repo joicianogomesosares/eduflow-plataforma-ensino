@@ -9,7 +9,7 @@
   var curso = buscarCurso(EduUI.param("id"));
   if (!curso || !curso.quiz || !curso.quiz.length) {
     document.getElementById("quiz-area").innerHTML =
-      '<div class="empty-state"><div class="emoji">😕</div><h3>Quiz indisponível</h3>' +
+      '<div class="empty-state"><div class="emoji">' + EduIcons.svg("alert-circle", 46) + '</div><h3>Quiz indisponível</h3>' +
       '<a class="btn btn-primary" href="index.html">Voltar ao catálogo</a></div>';
     return;
   }
@@ -68,10 +68,10 @@
 
     if (i === q.correta) {
       acertos++;
-      elFeedback.textContent = "✓ Resposta correta!";
+      elFeedback.innerHTML = EduIcons.svg("check", 18) + " Resposta correta!";
       elFeedback.className = "quiz-feedback ok";
     } else {
-      elFeedback.textContent = "✕ A resposta certa era " + LETRAS[q.correta] + ".";
+      elFeedback.innerHTML = EduIcons.svg("x", 18) + " A resposta certa era " + LETRAS[q.correta] + ".";
       elFeedback.className = "quiz-feedback no";
     }
     elProxima.disabled = false;
@@ -108,7 +108,7 @@
       '</p>' +
       '<div class="acoes">' +
         (aprovado
-          ? '<a class="btn btn-primary btn-lg" href="certificado.html?curso=' + curso.id + '">📜 Gerar certificado</a>'
+          ? '<a class="btn btn-primary btn-lg" href="certificado.html?curso=' + curso.id + '">' + EduIcons.svg("award", 18) + ' Gerar certificado</a>'
           : '<button class="btn btn-primary btn-lg" id="btn-refazer">Refazer o quiz</button>') +
         '<a class="btn btn-ghost btn-lg" href="curso.html?id=' + curso.id + '">Voltar ao curso</a>' +
       '</div>';

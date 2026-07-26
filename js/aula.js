@@ -12,7 +12,7 @@
 
   if (!curso || !curso.aulas[idx]) {
     document.querySelector(".section .container").innerHTML =
-      '<div class="empty-state"><div class="emoji">😕</div><h3>Aula não encontrada</h3>' +
+      '<div class="empty-state"><div class="emoji">' + EduIcons.svg("alert-circle", 46) + '</div><h3>Aula não encontrada</h3>' +
       '<a class="btn btn-primary" href="index.html">Voltar ao catálogo</a></div>';
     return;
   }
@@ -26,12 +26,21 @@
     '<a href="index.html">Cursos</a> › <a href="curso.html?id=' + curso.id + '">' + EduUI.escapar(curso.titulo) + '</a> › Aula ' + (idx + 1);
 
   var area = document.getElementById("video-area");
-  area.style.background = curso.gradiente;
+  var tint = area.querySelector(".video-tint");
+  if (tint) tint.style.background = curso.gradiente;
+
+  // Poster do player: usa a foto de capa do próprio curso (o HTML já traz
+  // uma foto padrão, então continua funcionando mesmo sem esta troca).
+  var poster = area.querySelector(".poster");
+  if (poster && curso.capa) {
+    poster.src = curso.capa;
+    poster.alt = "Prévia da aula — " + curso.capaAlt;
+  }
   document.getElementById("video-caption").innerHTML =
     '<strong>' + EduUI.escapar(curso.titulo) + '</strong> · Aula ' + (idx + 1) + ' de ' + total;
 
   document.getElementById("aula-meta").innerHTML =
-    '<span>📺 Aula ' + (idx + 1) + '</span><span>·</span><span>⏱ ' + aula.duracao + '</span><span>·</span><span>' + EduUI.escapar(curso.categoria) + '</span>';
+    '<span>' + EduIcons.svg("play-circle", 15) + 'Aula ' + (idx + 1) + '</span><span>·</span><span>' + EduIcons.svg("clock", 15) + aula.duracao + '</span><span>·</span><span>' + EduUI.escapar(curso.categoria) + '</span>';
   document.getElementById("aula-titulo").textContent = aula.titulo;
   document.getElementById("aula-descricao").textContent = aula.descricao;
   document.getElementById("btn-voltar-curso").href = "curso.html?id=" + curso.id;
@@ -48,7 +57,7 @@
   var btnConcluir = document.getElementById("btn-concluir");
   function atualizarBotao() {
     var done = EduStore.isAulaConcluida(curso.id, idx);
-    btnConcluir.textContent = done ? "✓ Concluída — desmarcar" : "Marcar como concluída";
+    btnConcluir.innerHTML = done ? (EduIcons.svg("check", 18) + " Concluída — desmarcar") : "Marcar como concluída";
     btnConcluir.classList.toggle("btn-primary", !done);
     btnConcluir.classList.toggle("btn-ghost", done);
     renderPlaylist();
@@ -77,9 +86,9 @@
       var cur = i === idx;
       return '<li class="' + (done ? "done" : "") + '">' +
         '<a class="' + (cur ? "current" : "") + '" href="aula.html?curso=' + curso.id + '&aula=' + i + '">' +
-          '<span class="n">' + (done ? "✓" : (i + 1)) + '</span>' +
+          '<span class="n">' + (done ? EduIcons.svg("check", 15) : (i + 1)) + '</span>' +
           '<span class="t"><b>' + EduUI.escapar(a.titulo) + '</b><span>' + a.duracao + '</span></span>' +
-          (cur ? '<span aria-hidden="true">▶</span>' : '') +
+          (cur ? '<span class="pl-now" aria-hidden="true">' + EduIcons.svg("play-solid", 13, { solid: true }) + '</span>' : '') +
         '</a></li>';
     }).join("");
   }
@@ -117,15 +126,20 @@
     tempoAtual.textContent = formatar(progresso * duracaoSeg);
   }
 
+  var ICON_PLAY_BIG = EduIcons.svg("play-solid", 34, { solid: true });
+  var ICON_PAUSE_BIG = EduIcons.svg("pause-solid", 30, { solid: true });
+  var ICON_PLAY_SM = EduIcons.svg("play-solid", 16, { solid: true });
+  var ICON_PAUSE_SM = EduIcons.svg("pause-solid", 16, { solid: true });
+
   function tocar() {
     if (progresso >= 1) { progresso = 0; }
     tocando = true;
-    playBtn.textContent = "❚❚"; playBtn.classList.add("playing"); ctrlPlay.textContent = "❚❚";
+    playBtn.innerHTML = ICON_PAUSE_BIG; playBtn.classList.add("playing"); ctrlPlay.innerHTML = ICON_PAUSE_SM;
     timer = setInterval(tick, 100);
   }
   function pausar() {
     tocando = false;
-    playBtn.textContent = "▶"; playBtn.classList.remove("playing"); ctrlPlay.textContent = "▶";
+    playBtn.innerHTML = ICON_PLAY_BIG; playBtn.classList.remove("playing"); ctrlPlay.innerHTML = ICON_PLAY_SM;
     clearInterval(timer);
   }
   function alternar() { tocando ? pausar() : tocar(); }
